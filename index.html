@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visca Barca</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: rgba(255,255,255,0.08);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #22c55e;
+      --accent-2: #38bdf8;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, sans-serif;
+      background: radial-gradient(circle at top, #1e293b, var(--bg));
+      color: var(--text);
+    }
+
+    .card {
+      width: min(90vw, 720px);
+      padding: 48px 32px;
+      border-radius: 24px;
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.12);
+      backdrop-filter: blur(10px);
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+    }
+
+    .logo {
+      width: 120px;
+      margin: 0 auto 24px;
+      color: var(--accent);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 6vw, 4.5rem);
+      letter-spacing: 0.02em;
+    }
+
+    p {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .accent {
+      color: var(--accent-2);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <svg class="logo" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo de Baca" role="img">
+      <circle cx="60" cy="60" r="52" stroke="currentColor" stroke-width="8" opacity="0.28"/>
+      <path d="M38 28H65C79 28 88 35 88 47C88 56 83 62 75 65C85 68 92 75 92 87C92 102 80 110 63 110H38V28Z" fill="currentColor"/>
+      <path d="M52 40V58H64C71 58 75 55 75 49C75 43 71 40 64 40H52Z" fill="#0f172a"/>
+      <path d="M52 70V98H65C74 98 79 93 79 84C79 75 74 70 65 70H52Z" fill="#0f172a"/>
+      <circle cx="95" cy="29" r="8" fill="#38bdf8"/>
+    </svg>
+
+    <h1>Hola <span class="accent">Baca</span></h1>
+    <p>Página simple en un solo archivo HTML con logo incluido.</p>
+  </main>
+</body>
+</html>
